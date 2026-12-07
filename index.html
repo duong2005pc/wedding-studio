@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25151e">
+  <title>Wedding Studio | 6 mẫu thiệp cưới</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Wedding Studio trang chủ"><span class="brand-mark">♡</span><span>Wedding <i>Studio</i></span></a>
+    <nav><a href="#library">Thư viện mẫu</a><a href="#editor">Tùy chỉnh</a><a href="#preview">Xem trước</a></nav>
+    <button class="music-pill" id="musicToggle" type="button"><span id="musicIcon">♫</span><span id="musicLabel">Phát Ngày Đầu Tiên</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR LOVE STORY, BEAUTIFULLY TOLD</p>
+        <h1>Một ngày trọng đại,<br><em>một câu chuyện riêng.</em></h1>
+        <p class="hero-desc">Tạo thiệp cưới trực tuyến với 6 phong cách độc đáo, hiệu ứng chuyển động riêng và những khoảnh khắc mang dấu ấn của hai bạn.</p>
+        <a class="primary-btn" href="#library">Khám phá 6 mẫu <span>↗</span></a>
+        <div class="hero-notes"><span>✦ 6 phong cách</span><span>✦ Tùy chỉnh dễ dàng</span><span>✦ Hiệu ứng riêng</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-card"><span class="hero-card-kicker">THE WEDDING OF</span><span class="hero-card-script">Our<br>Wedding</span><span class="hero-card-rule"></span><span class="hero-card-names">ANH & EM</span><span class="hero-card-date">20 · 12 · 2026</span></div>
+        <span class="floating flower">✿</span><span class="floating star">✧</span><span class="floating heart">♡</span>
+      </div>
+    </section>
+
+    <section class="section library-section" id="library">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Chọn phong cách <em>của bạn</em></h2></div><p>Mỗi mẫu là một trải nghiệm riêng — từ khoảnh khắc mở thiệp đến cách câu chuyện tình yêu được kể.</p></div>
+      <div class="template-grid" id="templateGrid"></div>
+    </section>
+
+    <section class="section workspace" id="editor">
+      <div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>Cá nhân hóa <em>thiệp cưới</em></h2></div><p>Thay đổi mẫu bất cứ lúc nào. Thông tin đã nhập sẽ được giữ lại khi chuyển mẫu.</p></div>
+      <div class="workspace-grid">
+        <form class="editor-panel" id="editorForm">
+          <div class="editor-title"><span class="step-number">01</span><div><h3>Thông tin của hai bạn</h3><p>Các thay đổi sẽ cập nhật ngay trên bản xem trước.</p></div></div>
+          <label>Tên chú rể<input id="groomName" type="text" maxlength="40" value="Minh Anh" placeholder="Tên chú rể"></label>
+          <label>Tên cô dâu<input id="brideName" type="text" maxlength="40" value="Thảo Vy" placeholder="Tên cô dâu"></label>
+          <div class="two-fields"><label>Ngày cưới<input id="weddingDate" type="date" value="2026-12-20"></label><label>Giờ tổ chức<input id="weddingTime" type="time" value="10:30"></label></div>
+          <label>Địa điểm<input id="venue" type="text" maxlength="100" value="The Garden Wedding, Hà Nội" placeholder="Tên địa điểm"></label>
+          <label>Lời mời<textarea id="message" rows="3" maxlength="240">Trân trọng kính mời bạn đến chung vui và chứng kiến khoảnh khắc hạnh phúc của chúng mình.</textarea></label>
+          <div class="editor-title upload-title"><span class="step-number">02</span><div><h3>Thêm ảnh kỷ niệm</h3><p>Ảnh của cô dâu chú rể do khách tự tải lên.</p></div></div>
+          <label class="upload-box" for="couplePhoto"><span class="upload-plus">＋</span><strong>Chọn ảnh cô dâu chú rể</strong><small>JPG, PNG, WEBP · ảnh chỉ xem trước trên thiết bị này</small><input id="couplePhoto" type="file" accept="image/*"></label>
+          <div class="editor-actions"><button type="button" class="outline-btn" id="resetBtn">Đặt lại</button><button type="button" class="primary-btn" id="previewBtn">Xem thiệp <span>↗</span></button></div>
+        </form>
+        <div class="preview-column" id="preview">
+          <div class="preview-top"><span><i class="live-dot"></i> BẢN XEM TRƯỚC</span><button type="button" id="changeTemplateBtn" class="text-btn">♡ Đổi mẫu thiệp</button></div>
+          <article class="invitation theme-golden" id="invitation">
+            <div class="invite-decor decor-top">✧ ❧ ✧</div>
+            <div class="invite-inner">
+              <p class="invite-kicker">TRÂN TRỌNG KÍNH MỜI</p>
+              <p class="invite-script" id="inviteScript">The Wedding Of</p>
+              <div class="invite-photo" id="invitePhoto"><span>＋</span><small>Ảnh của hai bạn</small></div>
+              <h2 class="invite-names"><span id="previewGroom">Minh Anh</span><b>&</b><span id="previewBride">Thảo Vy</span></h2>
+              <p class="invite-message" id="previewMessage">Trân trọng kính mời bạn đến chung vui và chứng kiến khoảnh khắc hạnh phúc của chúng mình.</p>
+              <div class="invite-divider"><span>✦</span></div>
+              <p class="invite-date" id="previewDate">20 · 12 · 2026</p>
+              <p class="invite-time" id="previewTime">10:30</p>
+              <p class="invite-venue" id="previewVenue">The Garden Wedding, Hà Nội</p>
+              <div class="invite-countdown" id="countdown">ĐANG ĐẾM NGƯỢC...</div>
+            </div>
+            <div class="invite-decor decor-bottom">✧ ❧ ✧</div>
+            <div class="petal-layer" aria-hidden="true"></div>
+          </article>
+          <div class="preview-controls"><button type="button" class="outline-btn" id="previousTemplate">← Mẫu trước</button><span id="templatePosition">01 / 06</span><button type="button" class="outline-btn" id="nextTemplate">Mẫu tiếp →</button></div>
+          <div class="share-row"><button type="button" class="primary-btn" id="shareBtn">Sao chép link xem trước <span>↗</span></button><p id="shareNote">Link xem trước lưu thông tin dạng văn bản; ảnh tải lên không nằm trong link.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features">
+      <p class="eyebrow">EVERY DETAIL MATTERS</p><h2>Một thiệp cưới, <em>nhiều khoảnh khắc</em></h2>
+      <div class="feature-grid">
+        <article><span>✧</span><h3>Hiệu ứng riêng</h3><p>Phong bì mở, cánh hoa rơi, màn nhung kéo và nhiều chuyển động theo từng phong cách.</p></article>
+        <article><span>♫</span><h3>Nhạc nền</h3><p>Trình phát nhạc Ngày Đầu Tiên với nút bật/tắt do khách chủ động điều khiển.</p></article>
+        <article><span>♡</span><h3>Đổi mẫu linh hoạt</h3><p>Thử cả 6 mẫu và giữ nguyên thông tin đã nhập khi đổi phong cách.</p></article>
+        <article><span>↗</span><h3>Chia sẻ thiệp</h3><p>Bản demo tạo link xem trước. Link riêng có lưu trữ và RSVP sẽ được nối backend sau.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">♡</span><span>Wedding <i>Studio</i></span></a><p>Made with love · Your story, your invitation.</p></footer>
+
+  <audio id="weddingAudio" preload="none" loop><source src="ngay-dau-tien.mp3" type="audio/mpeg"></audio>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

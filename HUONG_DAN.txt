@@ -1,0 +1,41 @@
+WEDDING STUDIO – BẢN DEMO 6 MẪU
+
+CẤU TRÚC THƯ MỤC
+Đặt tất cả các file sau trong cùng một thư mục ở GitHub:
+- index.html
+- style.css
+- script.js
+- bg-golden.svg
+- bg-blush.svg
+- bg-garden.svg
+- bg-korean.svg
+- bg-cinema.svg
+- bg-royal.svg
+- ngay-dau-tien.mp3 (cậu tự thêm file nhạc hợp pháp)
+
+CÁCH CHẠY
+1. Tải các file trên và đặt cùng cấp trong thư mục dự án.
+2. Tải bài nhạc mà bạn có quyền sử dụng và đặt cạnh index.html với tên: ngay-dau-tien.mp3
+3. Mở index.html bằng trình duyệt hoặc dùng Live Server trong VS Code.
+4. Khi đưa lên GitHub, tải toàn bộ các file vào thư mục gốc (root) của repository.
+
+TÍNH NĂNG HIỆN CÓ
+- Thư viện 6 mẫu: THE GOLDEN PROMISE, Blush Romance, Garden Love, Korean Day, Cinema Night, Royal Classic.
+- Mỗi mẫu có tông màu, ảnh nền SVG, cách trình bày và animation khác nhau.
+- Đổi mẫu bằng cách bấm thẻ mẫu, nút Mẫu trước/Mẫu tiếp hoặc Đổi mẫu thiệp.
+- Thông tin tên, ngày, giờ, địa điểm, lời mời cập nhật trực tiếp.
+- Tải ảnh lên để xem trước trên thiết bị hiện tại; vùng ảnh ban đầu để trống.
+- Nhạc nền có nút bật/tắt; trình duyệt yêu cầu người xem bấm để phát.
+- Lưu thông tin chỉnh sửa trong localStorage của trình duyệt.
+- Sao chép link xem trước với thông tin văn bản được mã hóa trong URL.
+
+GIỚI HẠN BẢN DEMO
+- Ảnh tải lên chỉ hiển thị trên thiết bị hiện tại, không được lưu vào link hoặc máy chủ.
+- RSVP, lời chúc, sổ lưu bút và quản lý nhiều thiệp chưa có backend.
+- Link hiện tại là link xem trước mang dữ liệu văn bản, chưa phải hệ thống link riêng có lưu dữ liệu lâu dài.
+- Muốn nhiều khách tạo thiệp, lưu ảnh, RSVP và lời chúc thật cần backend + cơ sở dữ liệu + nơi lưu ảnh.
+- Google Fonts cần internet.
+
+LƯU Ý NHẠC
+Tên file nhạc phải đúng là ngay-dau-tien.mp3 và nằm cùng cấp với index.html.
+Chỉ sử dụng bản nhạc bạn có quyền sử dụng khi đăng website công khai.
